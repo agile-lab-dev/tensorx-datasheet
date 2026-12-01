@@ -34540,7 +34540,8 @@
     "supports_audio_input": true,
     "supports_image_size": false,
     "provider": "gemini",
-    "base_model": "gemini-2.5-flash"
+    "base_model": "gemini-2.5-flash",
+    "is_deprecated": true
   },
   "gemini/gemini-2.5-flash-image": {
     "cache_read_input_token_cost": 3e-08,
@@ -35156,7 +35157,8 @@
     "output_cost_per_token_above_200k_tokens_batches": 7.5e-06,
     "output_cost_per_token_above_200k_tokens_flex": 7.5e-06,
     "provider": "gemini",
-    "base_model": "gemini-2.5-pro"
+    "base_model": "gemini-2.5-pro",
+    "is_deprecated": true
   },
   "gemini/gemini-2.5-computer-use-preview-10-2025": {
     "supports_reasoning": true,
@@ -39413,7 +39415,8 @@
     "output_cost_per_image_above_1024_and_1536_pixels": 0.013,
     "output_cost_per_image_above_1536_and_1024_pixels": 0.013,
     "web_search_cost_per_request": 0.01,
-    "web_search_billing_unit": "per_request"
+    "web_search_billing_unit": "per_request",
+    "is_deprecated": true
   },
   "gpt-image-1.5-2025-12-16": {
     "cache_read_input_image_token_cost": 2e-06,
@@ -39455,7 +39458,8 @@
     "output_cost_per_image_above_1024_and_1536_pixels": 0.013,
     "output_cost_per_image_above_1536_and_1024_pixels": 0.013,
     "web_search_cost_per_request": 0.01,
-    "web_search_billing_unit": "per_request"
+    "web_search_billing_unit": "per_request",
+    "is_deprecated": true
   },
   "gpt-image-2": {
     "cache_read_input_image_token_cost": 2e-06,
@@ -43131,7 +43135,8 @@
     "output_cost_per_image_above_1024_and_1536_pixels_medium_quality": 0.015,
     "output_cost_per_image_above_1536_and_1024_pixels_medium_quality": 0.015,
     "web_search_cost_per_request": 0.01,
-    "web_search_billing_unit": "per_request"
+    "web_search_billing_unit": "per_request",
+    "is_deprecated": true
   },
   "gpt-realtime": {
     "cache_creation_input_audio_token_cost": 4e-07,
@@ -68075,7 +68080,8 @@
     "provider": "openai",
     "base_model": "chatgpt-image",
     "web_search_cost_per_request": 0.01,
-    "web_search_billing_unit": "per_request"
+    "web_search_billing_unit": "per_request",
+    "is_deprecated": true
   },
   "gemini/gemini-2.5-flash-native-audio-latest": {
     "supports_reasoning": true,
